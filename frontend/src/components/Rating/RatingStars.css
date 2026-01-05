@@ -1,0 +1,37 @@
+.rating-stars {
+  display: inline-flex;
+  gap: 4px;
+  align-items: center;
+}
+
+.rating-stars.small {
+  font-size: 16px;
+}
+
+.rating-stars.medium {
+  font-size: 20px;
+}
+
+.rating-stars.large {
+  font-size: 24px;
+}
+
+.rating-stars .star {
+  color: var(--border-gray);
+  transition: var(--transition-fast);
+  user-select: none;
+}
+
+.rating-stars .star.filled {
+  color: var(--accent-yellow);
+}
+
+.rating-stars .star.editable {
+  cursor: pointer;
+}
+
+.rating-stars .star.editable:hover {
+  transform: scale(1.1);
+  color: #f59e0b;
+}
+

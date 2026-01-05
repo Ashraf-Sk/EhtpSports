@@ -1,0 +1,123 @@
+.rating-form {
+  background: var(--bg-white);
+  border: 1px solid var(--border-gray);
+  border-radius: var(--radius-md);
+  padding: var(--spacing-xl);
+}
+
+.rating-form-stars {
+  margin-bottom: var(--spacing-xl);
+}
+
+.rating-form-stars label {
+  display: block;
+  margin-bottom: var(--spacing-md);
+  color: var(--text-dark);
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.rating-form-comment {
+  margin-bottom: var(--spacing-xl);
+}
+
+.rating-form-comment label {
+  display: block;
+  margin-bottom: var(--spacing-md);
+  color: var(--text-dark);
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.rating-form-comment textarea {
+  width: 100%;
+  padding: var(--spacing-md);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  font-size: 14px;
+  font-family: inherit;
+  resize: vertical;
+  box-sizing: border-box;
+  transition: var(--transition-fast);
+}
+
+.rating-form-comment textarea:focus {
+  outline: none;
+  border-color: var(--primary-blue);
+  box-shadow: var(--focus-ring-blue);
+}
+
+.rating-form-comment textarea:disabled {
+  background-color: var(--bg-section);
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+.rating-form-comment-length {
+  text-align: right;
+  color: var(--text-light);
+  font-size: 12px;
+  margin-top: var(--spacing-xs);
+}
+
+.rating-form-actions {
+  display: flex;
+  gap: var(--spacing-md);
+  justify-content: flex-end;
+}
+
+.rating-form-cancel,
+.rating-form-submit {
+  padding: 10px 20px;
+  border: none;
+  border-radius: var(--radius-md);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition-fast);
+  min-height: 44px;
+}
+
+.rating-form-cancel {
+  background: var(--bg-section);
+  color: var(--text-dark);
+  border: 1px solid var(--border-gray);
+}
+
+.rating-form-cancel:hover:not(:disabled) {
+  background: var(--border-gray);
+}
+
+.rating-form-submit {
+  background: var(--primary-blue);
+  color: var(--bg-white);
+  box-shadow: var(--shadow-1);
+}
+
+.rating-form-submit:hover:not(:disabled) {
+  background: var(--primary-blue-dark);
+  box-shadow: var(--shadow-2);
+}
+
+.rating-form-submit:disabled {
+  background: var(--border-gray);
+  cursor: not-allowed;
+  opacity: 0.5;
+  box-shadow: none;
+}
+
+@media (max-width: 639px) {
+  .rating-form {
+    padding: var(--spacing-lg);
+  }
+
+  .rating-form-actions {
+    flex-direction: column;
+  }
+
+  .rating-form-cancel,
+  .rating-form-submit {
+    width: 100%;
+  }
+}
+

@@ -1,0 +1,139 @@
+.rating-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+}
+
+.rating-list-empty {
+  text-align: center;
+  padding: var(--spacing-2xl);
+  color: var(--text-light);
+  font-size: 14px;
+}
+
+.rating-item {
+  background: var(--bg-white);
+  border: 1px solid var(--border-gray);
+  border-radius: var(--radius-md);
+  padding: var(--spacing-lg);
+  transition: var(--transition-fast);
+}
+
+.rating-item:hover {
+  box-shadow: var(--shadow-1);
+}
+
+.rating-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: var(--spacing-lg);
+  margin-bottom: var(--spacing-md);
+}
+
+.rating-user {
+  display: flex;
+  gap: var(--spacing-md);
+  align-items: center;
+  flex: 1;
+}
+
+.rating-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-full);
+  object-fit: cover;
+  border: 2px solid var(--border-gray);
+}
+
+.rating-avatar-placeholder {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-full);
+  background: var(--primary-blue);
+  color: var(--bg-white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 16px;
+  border: 2px solid var(--border-gray);
+}
+
+.rating-user-info {
+  flex: 1;
+}
+
+.rating-user-name {
+  font-weight: 600;
+  color: var(--text-dark);
+  font-size: 14px;
+  margin-bottom: var(--spacing-xs);
+}
+
+.rating-date {
+  color: var(--text-light);
+  font-size: 12px;
+}
+
+.rating-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: var(--spacing-sm);
+}
+
+.rating-buttons {
+  display: flex;
+  gap: var(--spacing-sm);
+}
+
+.rating-edit-btn,
+.rating-delete-btn {
+  padding: 4px 12px;
+  border: none;
+  border-radius: var(--radius-sm);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition-fast);
+}
+
+.rating-edit-btn {
+  background: var(--primary-blue);
+  color: var(--bg-white);
+}
+
+.rating-edit-btn:hover {
+  background: var(--primary-blue-dark);
+}
+
+.rating-delete-btn {
+  background: var(--error-bg);
+  color: var(--error-text);
+}
+
+.rating-delete-btn:hover {
+  background: var(--error-border);
+}
+
+.rating-comment {
+  color: var(--text-dark);
+  font-size: 14px;
+  line-height: 1.5;
+  padding-top: var(--spacing-md);
+  border-top: 1px solid var(--border-gray);
+}
+
+@media (max-width: 639px) {
+  .rating-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .rating-actions {
+    align-items: flex-start;
+    width: 100%;
+  }
+}
+

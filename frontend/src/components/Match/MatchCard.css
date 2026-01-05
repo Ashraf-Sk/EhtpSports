@@ -1,0 +1,180 @@
+.match-card-link {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+
+.match-card {
+  background: var(--bg-white);
+  border: 1px solid var(--border-gray);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-lg);
+  margin-bottom: var(--spacing-lg);
+  box-shadow: var(--shadow-1);
+  transition: var(--transition-smooth);
+  cursor: pointer;
+}
+
+.match-card:hover {
+  box-shadow: var(--shadow-2);
+  transform: translateY(-2px);
+}
+
+.match-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-lg);
+  flex-wrap: wrap;
+  gap: var(--spacing-md);
+}
+
+.sport-badge {
+  padding: 6px 12px;
+  border-radius: var(--radius-full);
+  font-weight: 600;
+  font-size: 12px;
+  text-transform: capitalize;
+  letter-spacing: 0.025em;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+}
+
+/* Football Badge */
+.sport-badge[style*="football"],
+.sport-badge.football {
+  background: var(--football-bg);
+  color: var(--football-text);
+}
+
+/* Basketball Badge */
+.sport-badge[style*="basketball"],
+.sport-badge.basketball {
+  background: var(--basketball-bg);
+  color: var(--basketball-text);
+}
+
+/* Volleyball Badge */
+.sport-badge[style*="volleyball"],
+.sport-badge.volleyball {
+  background: var(--volleyball-bg);
+  color: var(--volleyball-text);
+}
+
+/* Running Badge */
+.sport-badge.running {
+  background: var(--running-bg);
+  color: var(--running-text);
+}
+
+/* Uno Badge */
+.sport-badge.uno {
+  background: var(--uno-bg);
+  color: var(--uno-text);
+}
+
+/* Chess Badge */
+.sport-badge.chess {
+  background: var(--chess-bg);
+  color: var(--chess-text);
+}
+
+/* Poker Badge */
+.sport-badge.poker {
+  background: var(--poker-bg);
+  color: var(--poker-text);
+}
+
+.skill-level {
+  background: var(--bg-section);
+  color: var(--text-light);
+  padding: 4px 10px;
+  border-radius: var(--radius-full);
+  font-size: 11px;
+  text-transform: capitalize;
+  font-weight: 600;
+  border: 1px solid var(--border-gray);
+}
+
+.match-card-body {
+  margin-bottom: var(--spacing-lg);
+}
+
+.match-date {
+  margin: 0 0 var(--spacing-md) 0;
+  color: var(--text-dark);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.match-time {
+  color: var(--text-light);
+  margin: var(--spacing-sm) 0;
+  font-size: 14px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+}
+
+.match-location {
+  color: var(--text-light);
+  margin: var(--spacing-sm) 0;
+  font-size: 14px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+}
+
+.match-description {
+  color: var(--text-dark);
+  margin: var(--spacing-md) 0 0 0;
+  font-size: 14px;
+  line-height: 1.6;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.match-card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: var(--spacing-lg);
+  border-top: 1px solid var(--border-gray);
+}
+
+.players-info {
+  color: var(--text-light);
+  font-size: 13px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+}
+
+.cancelled-badge {
+  background: var(--error-bg);
+  color: var(--error-text);
+  padding: 4px 10px;
+  border-radius: var(--radius-full);
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border: 1px solid var(--error-border);
+}
+
+@media (max-width: 639px) {
+  .match-card {
+    padding: var(--spacing-md);
+  }
+
+  .match-date {
+    font-size: 18px;
+  }
+}

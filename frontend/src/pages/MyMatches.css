@@ -1,0 +1,120 @@
+.tabs {
+  display: flex;
+  gap: var(--spacing-sm);
+  margin-bottom: var(--spacing-2xl);
+  border-bottom: 2px solid var(--border-gray);
+  background: var(--bg-white);
+  padding: var(--spacing-sm);
+  border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+  box-shadow: var(--shadow-1);
+}
+
+.tab {
+  background: none;
+  border: none;
+  padding: var(--spacing-lg) var(--spacing-xl);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  color: var(--text-light);
+  border-bottom: 3px solid transparent;
+  margin-bottom: -2px;
+  transition: var(--transition-fast);
+  border-radius: var(--radius-md) var(--radius-md) 0 0;
+  position: relative;
+  min-height: 44px;
+}
+
+.tab:hover {
+  color: var(--text-dark);
+  background: var(--bg-section);
+}
+
+.tab.active {
+  color: var(--primary-blue);
+  border-bottom-color: var(--primary-blue);
+  background: var(--primary-blue-light);
+}
+
+.no-matches {
+  text-align: center;
+  padding: var(--spacing-3xl) var(--spacing-xl);
+  background: var(--bg-white);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-1);
+  border: 1px solid var(--border-gray);
+  color: var(--text-light);
+}
+
+.no-matches p {
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: var(--spacing-xl);
+}
+
+.btn-create {
+  display: inline-block;
+  margin-top: var(--spacing-lg);
+  padding: 12px 24px;
+  background: var(--accent-yellow);
+  color: var(--text-dark);
+  text-decoration: none;
+  border-radius: var(--radius-md);
+  transition: var(--transition-fast);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  box-shadow: var(--shadow-1);
+  min-height: 44px;
+}
+
+.btn-create:hover {
+  background: var(--accent-yellow-dark);
+  box-shadow: var(--shadow-2);
+}
+
+.btn-create:active {
+  box-shadow: var(--focus-ring-yellow);
+}
+
+.matches-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+}
+
+.loading {
+  text-align: center;
+  padding: var(--spacing-3xl) var(--spacing-xl);
+  background: var(--bg-white);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-1);
+  border: 1px solid var(--border-gray);
+  color: var(--text-light);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+@media (max-width: 1023px) {
+  .tabs {
+    flex-direction: column;
+    gap: var(--spacing-xs);
+  }
+
+  .tab {
+    width: 100%;
+    text-align: left;
+    border-radius: var(--radius-md);
+    border-bottom: none;
+  }
+
+  .tab.active {
+    border-bottom: none;
+  }
+}
+
+@media (max-width: 639px) {
+  .tabs {
+    padding: var(--spacing-xs);
+  }
+}
